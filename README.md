@@ -8,7 +8,7 @@
 
 ## About Me
 
-I'm a passionate developer with a love for coding and technology. I enjoy working on various projects and continually learning new things.
+I am fascinated about uncovering insights.
 
 - 🌱 I’m currently learning Data science
 - 👯 I’m looking to collaborate on ML/AI
